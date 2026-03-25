@@ -1,0 +1,33 @@
+# Git Attributes Configuration
+
+# Line endings handling
+* text=auto
+
+# Python files
+*.py text eol=lf
+*.ipynb text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Images
+*.tif binary
+*.tiff binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+
+# Models
+*.h5 binary
+*.pt binary
+*.pth binary
+*.pkl binary
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
